@@ -1,0 +1,1 @@
+export interface Trip { id: string; country: string; city: string; arrival: string; departure: string; imageUrl: string; entries: Entry[]; expenses: Expense[]; } export interface Entry { id: string; date: string; content: string; } export interface Expense { id: string; category: 'Food' | 'Transport' | 'Lodging' | 'Activity'; amount: number; description: string; }
